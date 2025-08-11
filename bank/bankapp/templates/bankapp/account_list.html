@@ -1,0 +1,9 @@
+<!-- bankapp/templates/bankapp/account_list.html -->
+<h1>Список счетов</h1>
+<ul>
+    {% for account in accounts %}
+        <li>{{ account.owner }} — {{ account.balance }}₽</li>
+    {% empty %}
+        <li>Нет счетов в базе.</li>
+    {% endfor %}
+</ul>
